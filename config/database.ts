@@ -23,8 +23,8 @@ export const database = {
     | for example: select * from "users" [1] 2.15ms. Defaults to APP_DEBUG.
     |
     */
-
-  log_queries: env("DB_LOG_QUERIES", env("APP_DEBUG", false)),
+  log_queries: false,
+  log_query_bindings: env("DB_LOG_QUERY_BINDINGS", false),
 
   connections: {
     mysql: {

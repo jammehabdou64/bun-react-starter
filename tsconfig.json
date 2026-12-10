@@ -14,14 +14,13 @@
     "skipLibCheck": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
-    "noImplicitOverride": true,
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false,
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "baseUrl": ".",
-    "ignoreDeprecations": "6.0",
+
+    "ignoreDeprecations": "5.0",
     "paths": {
       "@Models/*": ["./app/Models/*"],
       "@Controllers/*": ["./app/Http/Controllers/*"],
@@ -33,5 +32,5 @@
     }
   },
   "include": ["**/*.ts", "**/*.tsx"],
-  "exclude": ["node_modules", "build", "bootstrap/ssr", "public"]
+  "exclude": ["node_modules", "build", "bootstrap/ssr", "public", "Core"]
 }

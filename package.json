@@ -21,7 +21,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-react": "^6.3.0",
     "axios": "^1.21.1",
-    "javel-jcc": "0.0.4",
+    "javel-jcc": "0.0.8",
     "laravel-vite-plugin": "^3.2.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

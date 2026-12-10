@@ -14,7 +14,15 @@
     "app/**/*.ts",
     "routes/**/*.ts",
     "config/**/*.ts",
-    "database/**/*.ts"
+    "database/**/*.ts",
+    "Core/**/*.js"
   ],
-  "exclude": ["node_modules", "build", "resources"]
+  "exclude": [
+    "node_modules",
+    "build",
+    "resources",
+    "Core/**/*.test.js",
+    "Core/**/*.spec.js",
+    "Core/**/tests/**"
+  ]
 }

@@ -6,11 +6,11 @@ export class RegisterRequest extends FormRequest<{
   password: string;
   password_confirmation: string;
 }> {
-  override authorize(): boolean {
+  authorize(): boolean {
     return true;
   }
 
-  override rules() {
+  rules() {
     return {
       name: "required",
       email: "required|email|unique:users,email",

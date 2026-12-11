@@ -10,7 +10,7 @@
         "@tailwindcss/vite": "^4.3.5",
         "@vitejs/plugin-react": "^6.3.0",
         "axios": "^1.21.1",
-        "javel-jcc": "0.0.8",
+        "javel-jcc": "0.0.9",
         "laravel-vite-plugin": "^3.2.1",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -196,7 +196,7 @@
 
     "inflection": ["inflection@3.0.2", "", {}, "sha512-+Bg3+kg+J6JUWn8J6bzFmOWkTQ6L/NHfDRSYU+EVvuKHDxUDHAXgqixHfVlzuBQaPOTac8hn43aPhMNk6rMe3g=="],
 
-    "javel-jcc": ["javel-jcc@0.0.8", "", { "dependencies": { "@faker-js/faker": "^10.6.0", "@types/bun": "^1.4.0", "axios": "^1.22.0", "colors": "1.4.0", "commander": "^15.1.0", "date-fns": "^4.4.0", "inflection": "^3.0.2", "nodemailer": "^10.6.6", "reflect-metadata": "^0.2.2", "uuid": "^14.0.3" }, "peerDependencies": { "typescript": "^5" } }, "sha512-yVkSaZFWGmLF7/MwFII2d8uNRMAfJ4riGVOtrq3h3KHI0lKi146w7cf+xz2AwsnAdATGgFQJwilaAJBD+mTYCQ=="],
+    "javel-jcc": ["javel-jcc@0.0.9", "", { "dependencies": { "@faker-js/faker": "^10.6.0", "@types/bun": "^1.4.0", "axios": "^1.22.0", "colors": "1.4.0", "commander": "^15.1.0", "date-fns": "^4.4.0", "inflection": "^3.0.2", "nodemailer": "^10.6.6", "reflect-metadata": "^0.2.2", "uuid": "^14.0.3" }, "peerDependencies": { "typescript": "^5" } }, "sha512-V0WNuS/P4+GaiVEs8Pq2GvOzhRygqScBxD6ALteg4F1banP/TN/VH6oCeWn/f2Iv/QBFNCaliTEUuH/c21IU7g=="],
 
     "jiti": ["jiti@2.7.0", "", { "bin": { "jiti": "lib/jiti-cli.mjs" } }, "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="],
 

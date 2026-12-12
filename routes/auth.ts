@@ -66,6 +66,8 @@ Route.get("/email/verify", [
 Route.get("/email/verify/{id}/{hash}", [VerifyEmailController, "verify"])
   .middleware("auth")
   .name("verification.verify");
+
+//
 Route.post("/email/verification-notification", [
   EmailVerificationNotificationController,
   "store",

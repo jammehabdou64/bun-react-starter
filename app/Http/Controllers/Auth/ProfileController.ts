@@ -44,11 +44,10 @@ export class ProfileController extends Controller {
     const next = String(await request.validated("password"));
     const user = await Auth.user();
     if (!user || !(await Hash.check(current, user.getAuthPassword()))) {
-      return (
-        await response()
-          .back("/profile")
-          .withErrors({ current_password: "The password is incorrect." })
-      ).toResponse();
+      return response()
+        .back("/profile")
+        .withErrors({ current_password: "The password is incorrect." })
+        .toResponse();
     }
     user.setAuthPassword(await Hash.make(next));
     await user.save();

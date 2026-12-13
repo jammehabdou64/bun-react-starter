@@ -9,6 +9,7 @@ import { logging } from "./logging";
 import { mail } from "./mail";
 import { queue } from "./queue";
 import { session } from "./session";
+import { aegis } from "./aegis";
 
 export const config = {
   app,
@@ -22,4 +23,5 @@ export const config = {
   mail,
   queue,
   session,
+  aegis,
 };

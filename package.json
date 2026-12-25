@@ -12,19 +12,19 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0"
   },
   "dependencies": {
-    "@inertiajs/react": "^3.11.0",
-    "@inertiajs/vite": "^3.11.0",
+    "@inertiajs/react": "^3.12.0",
+    "@inertiajs/vite": "^3.12.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-react": "^6.3.0",
-    "axios": "^1.21.1",
-    "javel-jcc": "0.0.10",
-    "laravel-vite-plugin": "^3.2.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axios": "^1.23.0",
+    "javel-jcc": "0.0.11",
+    "laravel-vite-plugin": "^3.2.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vite": "^8.3.8"
+    "vite": "^8.4.6"
   }
 }

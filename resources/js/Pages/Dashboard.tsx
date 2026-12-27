@@ -12,7 +12,9 @@ export default function Dashboard() {
       {status ? <p className="kit-status">{status}</p> : null}
       <div className="kit-card kit-wide">
         <h1 className="kit-title">Dashboard</h1>
-        <p className="kit-muted mt-3">You're logged in{auth?.user?.name ? ` as ${auth.user.name}` : ""}.</p>
+        <p className="kit-muted mt-3">
+          You're logged in{auth?.name ? ` as ${auth.name}` : ""}.
+        </p>
       </div>
     </AuthenticatedLayout>
   );

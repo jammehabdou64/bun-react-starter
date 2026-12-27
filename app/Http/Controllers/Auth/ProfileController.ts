@@ -2,27 +2,28 @@ import { Action, Auth, Controller, Hash, Inject, Inertia } from "javel-jcc";
 import { DeleteAccountRequest } from "../../Requests/DeleteAccountRequest";
 import { PasswordUpdateRequest } from "../../Requests/PasswordUpdateRequest";
 import { ProfileUpdateRequest } from "../../Requests/ProfileUpdateRequest";
+import type { User } from "@Models/User";
 
 @Inject()
 export class ProfileController extends Controller {
-  @Action()
-  edit() {
+  //
+  async edit() {
     return Inertia.render("Profile/Edit");
   }
 
   @Action()
   async update(request: ProfileUpdateRequest) {
     const data = await request.validated();
-    const user = await Auth.user();
+    const user = (await Auth.user()) as User;
     if (!user) {
       return response().redirect("/login").toResponse();
     }
     const email = String(data.email);
-    const changed = email !== String(user.getAttribute("email") ?? "");
-    user.setAttribute("name", String(data.name));
-    user.setAttribute("email", email);
+    const changed = email !== String(user.email ?? "");
+    user.name = data.name;
+    user.email = email;
     if (changed) {
-      user.setAttribute("email_verified_at", null);
+      user.email_verified_at = null;
     }
     await user.save();
     if (changed) {

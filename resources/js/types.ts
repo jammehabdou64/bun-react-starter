@@ -5,7 +5,7 @@ export type AuthUser = {
 
 export type SharedProps = {
   name?: string;
-  auth?: { user?: AuthUser };
+  auth?: AuthUser;
   errors?: Record<string, string>;
   flash?: { message?: string; type?: string };
 };

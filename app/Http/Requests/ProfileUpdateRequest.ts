@@ -1,6 +1,9 @@
 import { Auth, FormRequest } from "javel-jcc";
 
-export class ProfileUpdateRequest extends FormRequest {
+export class ProfileUpdateRequest extends FormRequest<{
+  name: string;
+  email: string;
+}> {
   authorize(): boolean {
     return true;
   }
